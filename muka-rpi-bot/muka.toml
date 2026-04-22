@@ -1,0 +1,21 @@
+[project]
+name = "muka-rpi-bot"
+
+[target]
+platform = "raspberry-pi"
+board = "raspberry-pi-5"
+
+[runtime]
+mode = "simulation"
+
+[simulation]
+step_delay_ms = 120
+noise_level = 0.02
+
+[robot.motors.left]
+type = "pwm"
+pin = 12
+
+[robot.sensors.imu]
+type = "mpu6050"
+bus = "i2c1"

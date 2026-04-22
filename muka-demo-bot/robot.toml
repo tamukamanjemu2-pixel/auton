@@ -1,0 +1,7 @@
+[motors.left]
+type = "pwm"
+pin = 12
+
+[sensors.imu]
+type = "mpu6050"
+bus = "i2c1"

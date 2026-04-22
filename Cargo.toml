@@ -1,0 +1,20 @@
+[workspace]
+members = [
+    "crates/auton-core",
+    "crates/auton-hal",
+    "crates/auton-esp32",
+    "crates/auton-sim",
+    "crates/auton-config",
+    "crates/auton-cli",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+clap = { version = "4.5.38", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+toml = "0.8.23"

@@ -1,0 +1,9 @@
+[package]
+name = "muka-rpi-bot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+auton-core = { path = "../crates/auton-core" }
+
+[workspace]

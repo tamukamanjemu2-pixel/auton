@@ -1,0 +1,21 @@
+[project]
+name = "muka-esp32-hw"
+
+[target]
+platform = "esp32"
+board = "esp32-devkit-v1"
+
+[runtime]
+mode = "hardware"
+
+[simulation]
+step_delay_ms = 120
+noise_level = 0.02
+
+[robot.motors.left]
+type = "pwm"
+pin = 12
+
+[robot.sensors.imu]
+type = "mpu6050"
+bus = "i2c1"

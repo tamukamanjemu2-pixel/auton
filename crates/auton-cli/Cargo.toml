@@ -1,0 +1,14 @@
+[package]
+name = "auton-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "muka"
+path = "src/main.rs"
+
+[dependencies]
+auton-config = { path = "../auton-config" }
+auton-core = { path = "../auton-core" }
+clap.workspace = true

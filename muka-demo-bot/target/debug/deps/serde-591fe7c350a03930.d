@@ -1,0 +1,14 @@
+/Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/deps/serde-591fe7c350a03930.d: /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/build/serde-5e78f8b7a72a1689/out/private.rs
+
+/Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/deps/libserde-591fe7c350a03930.rlib: /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/build/serde-5e78f8b7a72a1689/out/private.rs
+
+/Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/deps/libserde-591fe7c350a03930.rmeta: /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/build/serde-5e78f8b7a72a1689/out/private.rs
+
+/Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/tamuka/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/build/serde-5e78f8b7a72a1689/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/tamuka/RustroverProjects/auton/muka-demo-bot/target/debug/build/serde-5e78f8b7a72a1689/out
